@@ -1,0 +1,21 @@
+{
+  "whatsapp": "50230515605",
+  "productos": [
+    {"name": "Guirnalda 9 pies", "cat": "Navidad", "price": "Q60", "tag": "Más vendido"},
+    {"name": "Árbol navideño", "cat": "Navidad", "price": "Q125", "tag": ""},
+    {"name": "Set de esferas navideñas 48 pzs", "cat": "Navidad", "price": "Q165", "tag": ""},
+    {"name": "Bombas rojas 6 cm, 20 pzs", "cat": "Navidad", "price": "Q85", "tag": ""},
+    {"name": "Cajas de regalo navideñas", "cat": "Regalo", "price": "Desde Q22", "tag": "Nuevo"},
+    {"name": "Guirnalda acebo nevado", "cat": "Navidad", "price": "Q90", "tag": ""},
+    {"name": "Docena de ametralladoras", "cat": "Pirotecnia", "price": "Q72", "tag": ""},
+    {"name": "Cortina navideña", "cat": "Navidad", "price": "Q10", "tag": ""}
+  ],
+  "categorias": [
+    {"name": "Navidad", "desc": "Árboles, guirnaldas, esferas y adornos"},
+    {"name": "Cajas de regalo", "desc": "Cuadradas, redondas y con tapa transparente"},
+    {"name": "Juguetes", "desc": "Para niños y niñas de todas las edades"},
+    {"name": "Útiles escolares", "desc": "Cuadernos, carpetas y forros"},
+    {"name": "Hogar", "desc": "Plásticos, basureros y más"},
+    {"name": "Deportes y playa", "desc": "Pelotas, natación, sombrillas y hieleras"}
+  ]
+}
